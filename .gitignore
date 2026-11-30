@@ -1,0 +1,16 @@
+private-work/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.dmp
+*.core
+*.log
+__pycache__/
+.venv/
+node_modules/
+build/
+cmake-build-*/
+
